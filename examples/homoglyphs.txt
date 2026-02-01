@@ -1,0 +1,4 @@
+Normal word: Hello
+Cyrillic o: Hеllo
+Cyrillic a: pаssword
+Mixed: Аdmin

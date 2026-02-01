@@ -1,0 +1,5 @@
+Normal text​ with a zero-width space
+Another line‍ with zero-width joiner
+BiDi attack: ‮This text is reversed‬
+BOM in middle: ﻿ oops
+Soft hyphen: test­ word

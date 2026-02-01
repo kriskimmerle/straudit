@@ -1,0 +1,4 @@
+Line 1 with LF
+Line 2 with CRLF
+Line 3 with LF again
+Line 4 with CR onlyLine 5 with CRLF
